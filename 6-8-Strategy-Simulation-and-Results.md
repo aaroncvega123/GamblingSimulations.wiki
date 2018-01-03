@@ -25,7 +25,7 @@ Table 2: Distribution of how many rolls it takes to lose bankroll.
 ![](https://github.com/aaroncvega123/GamblingSimulations/blob/master/LossDistribution.png?raw=true)
 
 # Conclusion
-The strategy doesn't work in the long run. As we can see from Table 2, by playing 2000 games with a starting bankroll of $100, with each game consisting of 1000 rolls, we are likely to lose everything between 0 and 200 rolls.
+As we can see from Table 2, by playing 2000 games with a starting bankroll of $100, with each game consisting of 1000 rolls, we are likely to lose everything between 0 and 200 rolls. Although Table 1 is an almost unreadable mess, it illustrates how a player is more likely to lose their bankroll than make a profit. Altogether, this strategy doesn't work in the long run.
 
 # Reference files
 68StrategySimulation.py
