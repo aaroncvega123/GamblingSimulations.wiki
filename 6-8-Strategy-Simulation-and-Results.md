@@ -1,4 +1,4 @@
-![](http://static3.businessinsider.com/image/533af9246da811b335d906e6/how-to-play-craps-like-a-pro.jpg)
+![](https://www.prismcasino.com/wp-content/uploads/2013/04/cover5.jpg)
 # Introduction
 I recently became interested in casino games and wanted to see if there were ways to beat the system. One of the strategies I explored is something I call the "simple 6/8 system" for craps.
 
