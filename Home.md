@@ -1,2 +1,2 @@
 # Welcome to the GamblingSimulations wiki!
-Here, I aim to run gambling strategies through homemade simulations. The ultimate goal is to discover a profitable long-term strategy. Is this endeavor pointless? Most likely! But it's fun to think about.
+Here, I write about my findings from running gambling strategies through homemade simulations in order to find a profitable long-term strategy. Is this endeavor pointless? Most likely! But it's fun to think about.
