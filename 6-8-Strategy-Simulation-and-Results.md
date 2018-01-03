@@ -10,9 +10,6 @@ The system works as follows:
 * If either 6 or 8 are rolled, collect your winnings and increase the bet on the winning number by $2.
 * Repeat this until you lose your bets on 6 and 8.
 
-# Rationalizing the system
-It felt like the system would work because it capitalizes on winning streaks. At the same time, the amount of potential loss seems small.
-
 # Results
 House always wins, I suppose. I recorded 2 sets of data:
 * Table 1 shows your bankroll after a thousand rolls. Each line is a single game of 1000 rolls, starting with 100 dollars. The simulation was ran 2000 times.
