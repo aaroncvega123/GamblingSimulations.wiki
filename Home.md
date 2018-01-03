@@ -4,7 +4,7 @@ Here, I write about my statistical findings from running gambling strategies thr
 
 ## Current articles
 
-1/2/2018 [6/8 Strategy Simulation and Results](https://github.com/aaroncvega123/GamblingSimulations/wiki/6-8-Strategy-Simulation-and-Results)
+* 1/2/2018 [6/8 Strategy Simulation and Results](https://github.com/aaroncvega123/GamblingSimulations/wiki/6-8-Strategy-Simulation-and-Results)
 
 ## Possible future articles
 * Blackjack basic strategy
