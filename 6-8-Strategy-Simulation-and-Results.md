@@ -1,6 +1,6 @@
 ![](http://static3.businessinsider.com/image/533af9246da811b335d906e6/how-to-play-craps-like-a-pro.jpg)
 # Introduction
-I recently became interested in casino games and wanted to see if there were ways to beat the system. One of the strategies I explored is something I call the "simple 6/8 system" for the game craps.
+I recently became interested in casino games and wanted to see if there were ways to beat the system. One of the strategies I explored is something I call the "simple 6/8 system" for craps.
 
 By the way, I don't advocate gambling, nor do I think my findings are completely accurate. I wrote the simulation code in about an hour, so take it with a grain of salt.
 
