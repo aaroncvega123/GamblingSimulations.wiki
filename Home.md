@@ -3,4 +3,4 @@ Here, I write about my findings from running gambling strategies through homemad
 
 ## Articles
 
-1/2/2018 [6/8 System Simulation and Results](https://github.com/aaroncvega123/GamblingSimulations/wiki/6-8-Strategy-Simulation-and-Results)
+1/2/2018 [6/8 Strategy Simulation and Results](https://github.com/aaroncvega123/GamblingSimulations/wiki/6-8-Strategy-Simulation-and-Results)
